@@ -9,7 +9,7 @@ A comprehensive business intelligence and data visualization analysis of the **G
 ---
 
 ## Dashboard 1: Global Economic Performance
-![Global Economic Performance Dashboard](GP.png)
+![Global Economic Performance Dashboard](G P.png)
 
 ### Key Insights & Analysis
 * **Global Macroeconomic Snapshot:** Across the analyzed countries, total recorded GDP stands at **429M**, with a global average unemployment rate of **13%** (`0.13`) and an average tax revenue share of **15%** (`0.15`).
