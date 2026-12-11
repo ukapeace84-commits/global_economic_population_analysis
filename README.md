@@ -20,7 +20,7 @@ A comprehensive business intelligence and data visualization analysis of the **G
 ---
 
 ## Dashboard 2: Population & Urbanization Analysis
-![Population & Urbanization Dashboard](population_urbanization_dashboard.png)
+![Population & Urbanization Dashboard](population_urbanization.png)
 
 ### Key Insights & Analysis
 * **Global Demographic Overview:** Total analyzed world population reaches **7.64 billion**,
